@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الحجز</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+<header><h1>حجز إقامة</h1></header>
+
+<section>
+
+<form onsubmit="showMessage(); return false;">
+
+<input id="name" type="text" placeholder="الاسم" required>
+
+<input id="phone" type="tel" placeholder="رقم الهاتف" required>
+
+<select id="package">
+<option>اختر الحزمة</option>
+<option>يومية</option>
+<option>أسبوعية</option>
+<option>شهرية</option>
+</select>
+
+<input id="date" type="date">
+
+<textarea id="notes" placeholder="ملاحظات"></textarea>
+
+<button type="submit">إرسال الحجز</button>
+
+</form>
+
+</section>
+
+<footer>Loving Homes</footer>
+
+<script>
+function showMessage(){
+alert("تم إرسال الحجز بنجاح");
+}
+</script>
+
+</body>
+</html>
